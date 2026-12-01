@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kebijakan Privasi - Senter & SOS</title>
+<title>Kebijakan Privasi - Senter &amp; SOS</title>
 <style>
   * { box-sizing: border-box; }
   body {
@@ -11,36 +11,36 @@
     max-width: 720px;
     margin: 0 auto;
     padding: 40px 20px 80px;
-    line-height: 1.7;
-    color: #2b2b2b;
-    background: #fafafa;
+    line-height: 1.75;
+    color: #27272a;
+    background: #f6f6f5;
   }
   header {
-    border-bottom: 3px solid #4f46e5;
+    border-bottom: 2px solid #d4d4d8;
     padding-bottom: 20px;
     margin-bottom: 32px;
   }
   h1 {
     font-size: 26px;
     margin: 0 0 6px;
-    color: #1a1a1a;
+    color: #18181b;
   }
   .updated {
     font-size: 13px;
-    color: #777;
+    color: #71717a;
   }
   h2 {
     font-size: 18px;
-    color: #4f46e5;
+    color: #18181b;
     margin-top: 36px;
     margin-bottom: 10px;
     display: flex;
     align-items: center;
-    gap: 8px;
+    gap: 10px;
   }
   h2 .num {
-    background: #4f46e5;
-    color: #fff;
+    background: #3f3f46;
+    color: #fafafa;
     width: 24px;
     height: 24px;
     border-radius: 50%;
@@ -48,41 +48,44 @@
     align-items: center;
     justify-content: center;
     font-size: 13px;
+    font-weight: 600;
     flex-shrink: 0;
   }
-  p { margin: 10px 0; font-size: 15px; }
+  p { margin: 10px 0; font-size: 15px; color: #3f3f46; }
   ul { margin: 10px 0; padding-left: 20px; }
-  li { margin-bottom: 6px; font-size: 15px; }
-  strong { color: #1a1a1a; }
+  li { margin-bottom: 6px; font-size: 15px; color: #3f3f46; }
+  strong { color: #18181b; }
   a {
-    color: #4f46e5;
-    text-decoration: none;
+    color: #18181b;
+    text-decoration: underline;
+    text-underline-offset: 3px;
     word-break: break-all;
   }
-  a:hover { text-decoration: underline; }
+  a:hover { color: #52525b; }
   .card {
-    background: #fff;
-    border: 1px solid #e5e5e5;
+    background: #ffffff;
+    border: 1px solid #e4e4e7;
     border-radius: 12px;
     padding: 16px 20px;
     margin: 12px 0;
   }
   .badge {
     display: inline-block;
-    background: #eef2ff;
-    color: #4f46e5;
+    background: #e4e4e7;
+    color: #3f3f46;
     font-size: 12px;
     font-weight: 600;
+    letter-spacing: 0.4px;
     padding: 4px 10px;
     border-radius: 20px;
-    margin-bottom: 4px;
+    margin-bottom: 8px;
   }
   footer {
     margin-top: 48px;
     padding-top: 20px;
-    border-top: 1px solid #e5e5e5;
+    border-top: 1px solid #e4e4e7;
     font-size: 13px;
-    color: #888;
+    color: #71717a;
     text-align: center;
   }
 </style>
@@ -92,7 +95,7 @@
 <header>
   <span class="badge">SENTER &amp; SOS</span>
   <h1>Kebijakan Privasi</h1>
-  <div class="updated">Terakhir diperbarui: 24 September 2026</div>
+  <div class="updated">Terakhir diperbarui: 1 Desember 2026</div>
 </header>
 
 <p>
@@ -104,18 +107,21 @@
 <h2><span class="num">1</span> Informasi yang Kami Kumpulkan</h2>
 <p>
   Aplikasi ini sendiri <strong>tidak mengumpulkan, menyimpan, atau mengirimkan data pribadi</strong>
-  pengguna ke server kami. Aplikasi ini bekerja secara lokal di perangkat kamu.
+  pengguna (seperti nama, kontak, maupun teks yang diketik pada fitur Morse) ke server kami.
+  Seluruh fungsi senter dan penerjemah Morse berjalan secara lokal di perangkat kamu.
 </p>
 <p>
-  Namun, aplikasi ini menggunakan layanan pihak ketiga (Google AdMob) untuk menampilkan iklan,
-  yang dapat mengumpulkan data berikut secara otomatis:
+  Namun, aplikasi ini menggunakan layanan pihak ketiga (<strong>Google AdMob</strong> dan
+  <strong>Google Analytics for Firebase</strong>) yang dapat mengumpulkan data teknis dan
+  statistik secara otomatis:
 </p>
 <div class="card">
   <ul>
-    <li>Advertising ID</li>
-    <li>Informasi perangkat (model, sistem operasi, operator seluler)</li>
-    <li>Alamat IP</li>
-    <li>Data interaksi dengan iklan (klik, tayangan)</li>
+    <li>Advertising ID dan App Instance ID</li>
+    <li>Informasi perangkat (model perangkat, versi sistem operasi, bahasa, dan operator seluler)</li>
+    <li>Alamat IP dan perkiraan lokasi umum (tingkat negara/kota)</li>
+    <li>Data interaksi iklan (tayangan dan klik iklan melalui Google AdMob)</li>
+    <li>Data penggunaan aplikasi secara agregat (halaman yang dibuka, frekuensi penggunaan fitur senter/SOS/Morse, serta laporan performa aplikasi melalui Google Analytics)</li>
   </ul>
 </div>
 
@@ -130,26 +136,28 @@
     </li>
     <li>
       <strong>Akses Internet &amp; Status Jaringan</strong>: digunakan untuk memuat iklan dari
-      Google AdMob.
+      Google AdMob serta mengirimkan data statistik penggunaan anonim ke Google Analytics.
     </li>
   </ul>
 </div>
 
-<h2><span class="num">3</span> Layanan Pihak Ketiga — Google AdMob</h2>
+<h2><span class="num">3</span> Layanan Pihak Ketiga — Google AdMob &amp; Google Analytics</h2>
 <p>
-  Aplikasi ini menggunakan Google AdMob untuk menampilkan iklan (banner dan rewarded ads).
-  Google AdMob dapat mengumpulkan dan memproses data sesuai dengan kebijakan privasi mereka
-  sendiri. Untuk informasi lebih lanjut, silakan baca:
+  Aplikasi ini menggunakan <strong>Google AdMob</strong> untuk menampilkan iklan (banner dan
+  rewarded ads) serta <strong>Google Analytics for Firebase</strong> untuk memahami pola
+  penggunaan fitur dan meningkatkan stabilitas aplikasi. Layanan tersebut memproses data sesuai
+  kebijakan privasi Google:
 </p>
 <div class="card">
   <ul>
-    <li>Kebijakan Privasi Google: <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></li>
-    <li>Cara Google menggunakan data dari aplikasi yang menggunakan layanan mereka: <a href="https://policies.google.com/technologies/partner-sites" target="_blank">policies.google.com/technologies/partner-sites</a></li>
+    <li>Kebijakan Privasi Google: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></li>
+    <li>Privasi dan Keamanan di Firebase: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a></li>
+    <li>Cara Google menggunakan data dari aplikasi yang menggunakan layanan mereka: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">policies.google.com/technologies/partner-sites</a></li>
   </ul>
 </div>
 <p>
   Kamu dapat mengatur preferensi iklan personalisasi melalui pengaturan akun Google kamu di:
-  <a href="https://adssettings.google.com" target="_blank">adssettings.google.com</a>
+  <a href="https://adssettings.google.com" target="_blank" rel="noopener">adssettings.google.com</a>
 </p>
 
 <h2><span class="num">4</span> Anak-anak</h2>
@@ -161,8 +169,8 @@
 <h2><span class="num">5</span> Keamanan Data</h2>
 <p>
   Karena aplikasi ini tidak menyimpan data pribadi pengguna di server kami, risiko kebocoran data
-  dari sisi kami sangat minim. Data yang diproses oleh AdMob dilindungi sesuai standar keamanan
-  Google.
+  dari sisi kami sangat minim. Data analitik dan periklanan yang diproses oleh Google Analytics
+  dan Google AdMob dilindungi sesuai standar keamanan Google.
 </p>
 
 <h2><span class="num">6</span> Perubahan Kebijakan Privasi</h2>
